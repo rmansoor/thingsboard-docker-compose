@@ -34,7 +34,7 @@ services:
     restart: always
     image: "bitnamilegacy/kafka:4.0"
     ports:
-      - "9092:9092"
+      - "127.0.0.1:9092:9092"
     env_file:
       - ../kafka.env
   tb-js-executor:

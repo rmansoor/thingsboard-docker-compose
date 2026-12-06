@@ -1,0 +1,126 @@
+.env: line 46: -Xms256M: command not found
+.env: line 46: -Xms256M: command not found
+.env: line 46: -Xms256M: command not found
+.env: line 46: -Xms256M: command not found
+.env: line 46: -Xms256M: command not found
+.env: line 46: -Xms256M: command not found
+.env: line 46: -Xms256M: command not found
+.env: line 46: -Xms256M: command not found
+ Network basic_default Creating 
+ Network basic_default Creating 
+ Network basic_default Created 
+ Network basic_default Created 
+ Container basic-valkey-1 Creating 
+ Container basic-postgres-1 Creating 
+ Container basic-cassandra-1 Creating 
+ Container basic-cassandra-1 Created 
+ Container basic-valkey-1 Created 
+ Container basic-postgres-1 Created 
+ Container basic-cassandra-1 Starting 
+ Container basic-valkey-1 Starting 
+ Container basic-postgres-1 Starting 
+ Container basic-valkey-1 Started 
+ Container basic-postgres-1 Started 
+ Container basic-cassandra-1 Started 
+ Container basic-tb-monolith-run-0c35ff7e51c8 Creating 
+ Container basic-tb-monolith-run-0c35ff7e51c8 Created 
+Starting ThingsBoard installation ...
+21:54:20,738 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found logback-core version 1.5.38
+21:54:20,751 |-INFO in ch.qos.logback.classic.util.ContextInitializer@20c0a64d - Here is a list of configurators discovered as a service, by rank: 
+21:54:20,752 |-INFO in ch.qos.logback.classic.util.ContextInitializer@20c0a64d -   org.springframework.boot.logging.logback.RootLogLevelConfigurator
+21:54:20,752 |-INFO in ch.qos.logback.classic.util.ContextInitializer@20c0a64d - They will be invoked in order until ExecutionStatus.DO_NOT_INVOKE_NEXT_IF_ANY is returned.
+21:54:20,753 |-INFO in ch.qos.logback.classic.util.ContextInitializer@20c0a64d - Constructed configurator of type class org.springframework.boot.logging.logback.RootLogLevelConfigurator
+21:54:20,759 |-INFO in ch.qos.logback.classic.util.ContextInitializer@20c0a64d - org.springframework.boot.logging.logback.RootLogLevelConfigurator.configure() call lasted 3 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+21:54:20,759 |-INFO in ch.qos.logback.classic.util.ContextInitializer@20c0a64d - Trying to configure with ch.qos.logback.classic.util.DefaultJoranConfigurator
+21:54:20,762 |-INFO in ch.qos.logback.classic.util.ContextInitializer@20c0a64d - Constructed configurator of type class ch.qos.logback.classic.util.DefaultJoranConfigurator
+21:54:20,797 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
+21:54:20,797 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [file:/config/logback.xml]
+21:54:20,799 |-WARN in ch.qos.logback.classic.util.DefaultJoranConfigurator@455b6df1 - Resource [logback.xml] occurs multiple times on the classpath.
+21:54:20,800 |-WARN in ch.qos.logback.classic.util.DefaultJoranConfigurator@455b6df1 - Resource [logback.xml] occurs at [file:/usr/share/thingsboard/conf/logback.xml]
+21:54:20,800 |-WARN in ch.qos.logback.classic.util.DefaultJoranConfigurator@455b6df1 - Resource [logback.xml] occurs at [file:/config/logback.xml]
+21:54:21,068 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Scan attribute set to true. Will scan for configuration file changes.
+21:54:21,079 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Registering a new ReconfigureOnChangeTask ReconfigureOnChangeTask(born:1796334861078)
+21:54:21,081 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Will scan for changes in [/config/logback.xml] 
+21:54:21,081 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Setting ReconfigureOnChangeTask scanning period to 10 seconds
+21:54:21,085 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Main configuration file URL: file:/config/logback.xml
+21:54:21,085 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - FileWatchList= {/config/logback.xml}
+21:54:21,086 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - URLWatchList= {}
+21:54:21,093 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@4ddbbdf8 - value "/var/log/thingsboard/tb-monolith/thingsboard.log" substituted for "/var/log/thingsboard/${TB_SERVICE_ID}/thingsboard.log"
+21:54:21,094 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@4ddbbdf8 - value "/var/log/thingsboard/tb-monolith/thingsboard.%d{yyyy-MM-dd}.%i.log" substituted for "/var/log/thingsboard/${TB_SERVICE_ID}/thingsboard.%d{yyyy-MM-dd}.%i.log"
+21:54:21,097 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [fileLogAppender]
+21:54:21,097 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+21:54:21,112 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@4ddbbdf8 - value "/var/log/thingsboard/tb-monolith/thingsboard.log" substituted for "/var/log/thingsboard/${TB_SERVICE_ID}/thingsboard.log"
+21:54:21,120 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@4ddbbdf8 - value "/var/log/thingsboard/tb-monolith/thingsboard.%d{yyyy-MM-dd}.%i.log" substituted for "/var/log/thingsboard/${TB_SERVICE_ID}/thingsboard.%d{yyyy-MM-dd}.%i.log"
+21:54:21,128 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@1063737662 - setting totalSizeCap to 3 GB
+21:54:21,141 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@1063737662 - Archive files will be limited to [100 MB] each.
+21:54:21,141 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@1063737662 - No compression will be used
+21:54:21,162 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@1063737662 - Will use the pattern /var/log/thingsboard/tb-monolith/thingsboard.%d{yyyy-MM-dd}.%i.log for the active file
+21:54:21,197 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@1ab06251 - The date pattern is 'yyyy-MM-dd' from file name pattern '/var/log/thingsboard/tb-monolith/thingsboard.%d{yyyy-MM-dd}.%i.log'.
+21:54:21,197 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@1ab06251 - Roll-over at midnight.
+21:54:21,198 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@1ab06251 - Setting initial period to 2026-12-03T21:54:21.197Z
+21:54:21,203 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+21:54:21,285 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[fileLogAppender] - Active log file name: /var/log/thingsboard/tb-monolith/thingsboard.log
+21:54:21,286 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[fileLogAppender] - File property is set to [/var/log/thingsboard/tb-monolith/thingsboard.log]
+21:54:21,289 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [STDOUT]
+21:54:21,289 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+21:54:21,291 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+21:54:21,292 |-INFO in ch.qos.logback.core.ConsoleAppender[STDOUT] - NOTE: Writing to the console can be slow. Try to avoid logging to the 
+21:54:21,292 |-INFO in ch.qos.logback.core.ConsoleAppender[STDOUT] - console in production environments, especially in high volume systems.
+21:54:21,292 |-INFO in ch.qos.logback.core.ConsoleAppender[STDOUT] - See also https://logback.qos.ch/codes.html#slowConsole
+21:54:21,293 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.thingsboard.server] to INFO
+21:54:21,293 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.google.common.util.concurrent.AggregateFuture] to OFF
+21:54:21,293 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.kafka.common.utils.AppInfoParser] to WARN
+21:54:21,293 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [org.apache.kafka.clients] to WARN
+21:54:21,293 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+21:54:21,293 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [fileLogAppender] to Logger[ROOT]
+21:54:21,294 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [STDOUT] to Logger[ROOT]
+21:54:21,294 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@41ab013 - End of configuration.
+21:54:21,295 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@14bee915 - Registering current configuration as safe fallback point
+21:54:21,295 |-INFO in ch.qos.logback.classic.util.ContextInitializer@20c0a64d - ch.qos.logback.classic.util.DefaultJoranConfigurator.configure() call lasted 533 milliseconds. ExecutionStatus=DO_NOT_INVOKE_NEXT_IF_ANY
+
+  _____ _     _                 ____                      _
+ |_   _| |__ (_)_ __   __ _ ___| __ )  ___   __ _ _ __ __| |
+   | | | '_ \| | '_ \ / _` / __|  _ \ / _ \ / _` | '__/ _` |
+   | | | | | | | | | | (_| \__ \ |_) | (_) | (_| | | | (_| |
+   |_| |_| |_|_|_| |_|\__, |___/____/ \___/ \__,_|_|  \__,_|
+                      |___/
+
+ ===========================================================
+ :: ThingsBoard ::       (v4.4.0.2)
+ ===========================================================
+
+Discovered 7 LTS migration(s): [4.2.2.3, 4.3.1.2, 4.3.1.3, 4.3.1.4, 4.3.1.5, 4.3.1.6, 4.4.0.0]
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::allocateMemory has been called by io.netty.util.internal.PlatformDependent0$2 (jar:nested:/usr/share/thingsboard/bin/thingsboard.jar/!BOOT-INF/lib/netty-common-4.1.138.Final.jar!/)
+WARNING: Please consider reporting this to the maintainers of class io.netty.util.internal.PlatformDependent0$2
+WARNING: sun.misc.Unsafe::allocateMemory will be removed in a future release
+Starting ThingsBoard Installation...
+Installing DataBase schema for entities...
+Installing SQL DataBase schema part: schema-entities.sql
+Installing SQL DataBase schema indexes part: schema-entities-idx.sql
+Installing SQL DataBase schema PostgreSQL specific indexes part: schema-entities-idx-psql-addon.sql
+Installing SQL DataBase schema views: schema-views.sql
+Installing SQL DataBase schema functions: schema-functions.sql
+Successfully executed query: DROP VIEW IF EXISTS device_info_view CASCADE;
+Successfully executed query: CREATE OR REPLACE VIEW device_info_view AS SELECT * FROM device_info_active_attribute_view;
+Installing DataBase schema for timeseries...
+Installing Cassandra DataBase schema part: schema-keyspace.cql
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.kenai.jffi.internal.StubLoader in an unnamed module (jar:nested:/usr/share/thingsboard/bin/thingsboard.jar/!BOOT-INF/lib/jffi-1.3.11.jar!/)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Installing Cassandra DataBase schema part: schema-ts.cql
+Loading system data...
+Creating JWT admin settings...
+Loading system widgets
+Loading system SCADA symbols
+Creating default notification configs for system admin
+Creating default notification configs for all tenants
+Loading system images and resources...
+Installation finished successfully!
+
+======================================================
+:: Cluster Id: c2917662-899a-4c19-b67d-f2d8a395b61c ::
+======================================================
+

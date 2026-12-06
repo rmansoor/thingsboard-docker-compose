@@ -43,7 +43,7 @@ services:
     restart: always
     image: "${DOCKER_REPO}/${JS_EXECUTOR_DOCKER_NAME}:${TB_VERSION}"
     deploy:
-      replicas: 10
+      replicas: 2
     env_file:
       - ../tb-js-executor.env
   tb-monolith:
@@ -120,7 +120,7 @@ services:
     restart: always
     image: "${DOCKER_REPO}/${COAP_TRANSPORT_DOCKER_NAME}:${TB_VERSION}"
     ports:
-      - "5683:5683/udp"
+      - "127.0.0.1:5683:5683/udp"
     environment:
       TB_SERVICE_ID: tb-coap-transport
       JAVA_OPTS: "${JAVA_OPTS}"
@@ -134,12 +134,14 @@ services:
       - tb-monolith
   tb-lwm2m-transport:
     restart: always
+    deploy:
+      replicas: 0
     image: "${DOCKER_REPO}/${LWM2M_TRANSPORT_DOCKER_NAME}:${TB_VERSION}"
     ports:
-      - "5685:5685/udp"
-      - "5686:5686/udp"
-      - "5687:5687/udp"
-      - "5688:5688/udp"
+      - "127.0.0.1:5685:5685/udp"
+      - "127.0.0.1:5686:5686/udp"
+      - "127.0.0.1:5687:5687/udp"
+      - "127.0.0.1:5688:5688/udp"
     environment:
       TB_SERVICE_ID: tb-lwm2m-transport
       JAVA_OPTS: "${JAVA_OPTS}"
@@ -153,9 +155,11 @@ services:
       - tb-monolith
   tb-snmp-transport:
     restart: always
+    deploy:
+      replicas: 0
     image: "${DOCKER_REPO}/${SNMP_TRANSPORT_DOCKER_NAME}:${TB_VERSION}"
     ports:
-      - "1620:1620/udp"
+      - "127.0.0.1:1620:1620/udp"
     environment:
       TB_SERVICE_ID: tb-snmp-transport
       JAVA_OPTS: "${JAVA_OPTS}"
@@ -176,6 +180,8 @@ services:
       - ../tb-web-ui.env
   tb-vc-executor:
     restart: always
+    deploy:
+      replicas: 0
     image: "${DOCKER_REPO}/${TB_VC_EXECUTOR_DOCKER_NAME}:${TB_VERSION}"
     ports:
       - "8081"
@@ -199,12 +205,12 @@ services:
      - ./haproxy/letsencrypt:/etc/letsencrypt
      - ./haproxy/certs.d:/usr/local/etc/haproxy/certs.d
     ports:
-     - "80:80"
-     - "443:443"
-     - "1883:1883"
-     - "7070:7070"
-     - "9090:9090"
-     - "9999:9999"
+     - "127.0.0.1:80:80"
+     - "127.0.0.1:443:443"
+     - "127.0.0.1:1883:1883"
+     - "127.0.0.1:7070:7070"
+     - "127.0.0.1:9090:9090"
+     - "127.0.0.1:9999:9999"
     cap_add:
      - NET_ADMIN
     environment:
